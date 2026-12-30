@@ -1,0 +1,6 @@
+# High-risk (L3) paths need the code owner's review. Everything else does not,
+# so low-risk changes are not slowed down by approvals.
+/.github/                  @YOUR-USERNAME
+/AGENTS.md                 @YOUR-USERNAME
+/specs/                    @YOUR-USERNAME
+/src/incidentd/redact.py   @YOUR-USERNAME
